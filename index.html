@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <title>SaLon3R</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+
+    gtag('js', new Date());
+
+    gtag('config', 'G-PYVRSFMDRL');
+  </script>
+
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro" rel="stylesheet">
+
+  <link rel="stylesheet" href="./static/css/bulma.min.css">
+  <link rel="stylesheet" href="./static/css/bulma-carousel.min.css">
+  <link rel="stylesheet" href="./static/css/bulma-slider.min.css">
+  <link rel="stylesheet" href="./static/css/fontawesome.all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="./static/css/index.css">
+  <!-- <link rel="icon" href="./static/images/favicon.svg"> -->
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script defer src="./static/js/fontawesome.all.min.js"></script>
+  <script src="./static/js/bulma-carousel.min.js"></script>
+  <script src="./static/js/bulma-slider.min.js"></script>
+  <script src="./static/js/index.js"></script>
+  <!-- <script src="./static/js/script.js"></script> -->
+
+  <style>
+    .video-item {
+      width: 100%; 
+      height: 300px; 
+      object-fit: cover; 
+    }
+  </style>
+
+<style>
+  .colorful-title {
+    background: linear-gradient(90deg, #ff6b6b, #4ecdc4, #45b7d1);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    display: inline;
+  }
+  .colorful-icon {
+    color: #ff4040; /* Bright red for the scissor icon */
+  }
+</style>
+
+</head>
+<body>
+  <section class="hero">
+    <div class="hero-body">
+      <div class="container is-max-desktop">
+        <div class="columns is-centered">
+          <div class="column has-text-centered">
+            <h1 class="title is-1 publication-title"><span class="icon colorful-icon"><i class="fas fa-cut"></i></span> <span class="colorful-title">SaLon3R</span>: Structure-aware Long-term Generalizable 3D Reconstruction from Unposed Images</h1>            <h1 class="title is-1 publication-title" style="font-size: 150%;">Arxiv 2025</h1>
+            <div class="is-size-5 publication-authors">
+              <span class="author-block">
+                <a href="https://wrld.github.io/" target="_blank">Jiaxin Guo</a><sup>1,2</sup>,</span>
+              <span class="author-block">
+                <a href="https://openreview.net/profile?id=~Tongfan_Guan1" target="_blank">Tongfan Guan</a><sup>1</sup>,</span>
+              <span class="author-block">
+                Wenzhen Dong</A><sup>2</sup>,</span>
+              <span class="author-block">
+                <a href="https://wzzheng.net/" target="_blank">Wenzhao Zheng</a><sup>3</sup>,</span>
+              <span class="author-block">
+                Wenting Wang</A><sup>1</sup>,</span>                
+              <span class="author-block">
+                <a href="https://ywang-zju.github.io/" target="_blank">Yue Wang</a><sup>4</sup>,</span>
+              <span class="author-block">
+                <a href="https://www4.mae.cuhk.edu.hk/peoples/yam-yeung/" target="_blank">Yeung Yam</a><sup>1</sup>,</span>
+              <span class="author-block">
+                <a href="https://www4.mae.cuhk.edu.hk/peoples/liu-yun-hui/" target="_blank">Yun-Hui Liu</a><sup>1,2</sup><sup>†</sup></span>
+
+            </div>
+
+            <div class="is-size-5 publication-authors">
+              <span class="author-block" style="margin-right: 40px;">The Chinese University of Hong Kong<sup>1</sup></span>
+              <span class="author-block" style="margin-right: 40px;">Hong Kong Center for Logistics Robotics<sup>2</sup></span>
+              <span class="author-block" style="margin-right: 40px;">University of California, Berkeley<sup>3</sup></span>
+              <span class="author-block" style="margin-right: 40px;">Zhejiang University<sup>4</sup></span>
+              
+            </div>
+            <div class="column has-text-centered">
+                <span class="link-block">
+                <a href="https://www.researchgate.net/profile/Jiaxin-Guo-6/publication/396548217_SaLon3R_Structure-aware_Long-term_Generalizable_3D_Reconstruction_from_Unposed_Images/links/68f1bc17ffdca73694b873ac/SaLon3R-Structure-aware-Long-term-Generalizable-3D-Reconstruction-from-Unposed-Images.pdf?_tp=eyJjb250ZXh0Ijp7ImZpcnN0UGFnZSI6InByb2ZpbGUiLCJwYWdlIjoicHVibGljYXRpb24iLCJwcmV2aW91c1BhZ2UiOiJfZGlyZWN0In19"
+                   class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                      <i class="fas fa-file-pdf"></i>
+                  </span>
+                  <span>Paper</span>
+                </a>
+                </span>
+                <!-- Code Link. -->
+                <span class="link-block">
+                  <a href="https://github.com/wrld/SaLon3R"
+                    class="external-link button is-normal is-rounded is-dark">
+                    <span class="icon">
+                      <i class="fab fa-github"></i>
+                    </span>
+                    <span>Code Soon</span>
+                  </a>
+                </span>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container is-max-desktop">
+      <!-- Abstract. -->
+    <!-- abstract -->
+    <p class="title is-3 mt-5 has-text-centered"> Abstract </p>
+    <h2 class="title is-3" style="text-align: center; font-size: 125%;">
+  </h2>
+  <img src="./static/images/gs1.png">
+    <p class="content is-size-6 has-text-left">
+      Recent advances in 3D Gaussian Splatting (3DGS) have enabled generalizable, on-the-fly reconstruction of sequential input views.
+However, existing methods often predict per-pixel Gaussians and combine Gaussians from all views as the scene representation, leading to substantial redundancies and geometric inconsistencies in long-duration video sequences. To address this, we propose <strong>SaLon3R</strong>, a novel framework for <strong>S</strong>tructure-<strong>a</strong>ware, <strong>Lon</strong>g-term <strong>3</strong>DGS <strong>R</strong>econstruction.<strong> To our best knowledge, SaLon3R is the first online generalizable GS method capable of reconstructing over 50 views in over 10 FPS, with 50% to 90% redundancy removal.</strong> Our method introduces <em>compact anchor primitives</em> to eliminate redundancy through differentiable <em>saliency-aware Gaussian quantization</em>, coupled with a <em>3D Point Transformer</em> that refines anchor attributes and saliency to resolve cross-frame geometric and photometric inconsistencies. Specifically, we first leverage a 3D reconstruction backbone to predict dense per-pixel Gaussians and a saliency map encoding regional geometric complexity.
+Redundant Gaussians are compressed into compact anchors by prioritizing high-complexity regions. The 3D Point Transformer then learns spatial structural priors in 3D space from training data to refine anchor attributes and saliency, enabling regionally adaptive Gaussian decoding for geometric fidelity. Without known camera parameters or test-time optimization, our approach effectively resolves artifacts and prunes the redundant 3DGS in a single feed-forward pass. Experiments on multiple datasets demonstrate our state-of-the-art performance on both novel view synthesis and depth estimation, demonstrating superior efficiency, robustness, and generalization ability for long-term generalizable 3D reconstruction. Code will be released.    </p>
+      <!--/ Abstract. -->
+
+      <!-- Paper video. -->
+    </div>
+  </section>
+
+
+  <section class="hero is-light is-small">
+    <div class="hero-body">
+      <div class="container">
+        <div class=" has-text-centered">
+          <h2 class="title is-3">Qualitative Results of Reconstructed 3DGS</h2>
+          <h2 class="title is-3" style="text-align: center; font-size: 130%; margin-bottom: 2%;">Comparison with FreeSplat</h2>
+          <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; margin-bottom: 20px;">
+            <div style="text-align: center;">
+              <video poster="" class="sync-video-compare" data-group="compare" autoplay controls muted loop playsinline style="width: 100%; height: 250px; object-fit: cover;">
+                <source src="./static/videos/nips25/compare_1.mp4" type="video/mp4">
+              </video>
+              <h4 style="margin-top: 10px; font-weight: bold;">FreeSplat (w/ GT Pose)</h4>
+            </div>
+            <div style="text-align: center;">
+              <video poster="" class="sync-video-compare" data-group="compare" autoplay controls muted loop playsinline style="width: 100%; height: 250px; object-fit: cover;">
+                <source src="./static/videos/nips25/compare_2.mp4" type="video/mp4">
+              </video>
+              <h4 style="margin-top: 10px; font-weight: bold;">Ours (w/o GT Pose)</h4>
+            </div>
+          </div>
+          <h2 class="title is-3" style="text-align: center; font-size: 130%; margin-bottom: -0.1%;">Visualization of Progressive 3DGS Reconstruction</h2>
+          <div id="results-carousel" class="carousel results-carousel" data-slides-to-show="2">
+            <div class="item item-steve">
+              <video poster="" id="steve" autoplay controls muted loop playsinline style="width: 100%; height: 300px; object-fit: cover;">
+                <source src="./static/videos/nips25/1.webm" type="video/webm">
+              </video>
+            </div>
+            <div class="item item-chair-tp">
+              <video poster="" id="chair-tp" autoplay controls muted loop playsinline style="width: 100%; height: 300px; object-fit: cover;">
+                <source src="./static/videos/nips25/2.webm" type="video/webm">
+              </video>
+            </div>
+            <div class="item item-shiba">
+              <video poster="" id="shiba" autoplay controls muted loop playsinline style="width: 100%; height: 300px; object-fit: cover;">
+                <source src="./static/videos/nips25/3.webm" type="video/webm">
+              </video>
+            </div>
+            <div class="item item-fullbody">
+              <video poster="" id="fullbody" autoplay controls muted loop playsinline style="width: 100%; height: 300px; object-fit: cover;">
+                <source src="./static/videos/nips25/4.webm" type="video/webm">
+              </video>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- <section class="hero is-light is-small">
+    <div class="hero-body">
+      <div class="container">
+        <div class=" has-text-centered">
+          <h2 class="title is-3">Qualitative Results</h2>
+          <h2 class="title is-3" style="text-align: center; font-size: 130%; margin-bottom: -0.1%;">Visualization of Our Estimated Video Depth</h2>
+          <div id="results-carousel" class="carousel results-carousel" data-slides-to-show="3">
+            <div class="item item-steve">
+              <video poster="" id="steve" autoplay controls muted loop playsinline style="width: 100%; height: 300px; object-fit: cover;">
+                <source src="./static/videos/nips25/1.webm" type="video/webm">
+              </video>
+            </div>
+            <div class="item item-chair-tp">
+              <video poster="" id="chair-tp" autoplay controls muted loop playsinline style="width: 100%; height: 300px; object-fit: cover;">
+                <source src="./static/videos/nips25/2.webm" type="video/webm">
+              </video>
+            </div>
+            <div class="item item-shiba">
+              <video poster="" id="shiba" autoplay controls muted loop playsinline style="width: 100%; height: 300px; object-fit: cover;">
+                <source src="./static/videos/nips25/3.webm" type="video/webm">
+              </video>
+            </div>
+            <div class="item item-fullbody">
+              <video poster="" id="fullbody" autoplay controls muted loop playsinline style="width: 100%; height: 300px; object-fit: cover;">
+                <source src="./static/videos/nips25/4.webm" type="video/webm">
+              </video>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section> -->
+
+  <!-- <section class="hero is-light is-small">
+    <div class="hero-body">
+      <div class="container">
+        <div class=" has-text-centered">
+          <h2 class="title is-3" style="text-align: center; font-size: 130%; margin-top: -2%; margin-bottom: -0.1%;">Visualization of Our Estimated Point Clouds & Poses</h2>
+          <div id="results-carousel" class="carousel results-carousel" data-slides-to-show="2">
+            <div class="item">
+              <div style="display: flex; gap: 10px;">
+                <div style="flex: 1;">
+                  <h4 style="text-align: center; margin-bottom: 10px;">RGB</h4>
+                  <video poster="" class="video-item sync-video" data-group="1" autoplay controls muted loop playsinline>
+                    <source src="./static/videos/nips25_ours_rgb/1.mp4" type="video/mp4">
+                  </video>
+                </div>
+                <div style="flex: 1;">
+                  <h4 style="text-align: center; margin-bottom: 10px;">Depth</h4>
+                  <video poster="" class="video-item sync-video" data-group="1" autoplay controls muted loop playsinline>
+                    <source src="./static/videos/nips25_ours_depth/1.mp4" type="video/mp4">
+                  </video>
+                </div>
+              </div>
+            </div>
+            <div class="item">
+              <div style="display: flex; gap: 10px;">
+                <div style="flex: 1;">
+                  <h4 style="text-align: center; margin-bottom: 10px;">RGB</h4>
+                  <video poster="" class="video-item sync-video" data-group="2" autoplay controls muted loop playsinline>
+                    <source src="./static/videos/nips25_ours_rgb/2.mp4" type="video/mp4">
+                  </video>
+                </div>
+                <div style="flex: 1;">
+                  <h4 style="text-align: center; margin-bottom: 10px;">Depth</h4>
+                  <video poster="" class="video-item sync-video" data-group="2" autoplay controls muted loop playsinline>
+                    <source src="./static/videos/nips25_ours_depth/2.mp4" type="video/mp4">
+                  </video>
+                </div>
+              </div>
+            </div>
+            <div class="item">
+              <div style="display: flex; gap: 10px;">
+                <div style="flex: 1;">
+                  <h4 style="text-align: center; margin-bottom: 10px;">RGB</h4>
+                  <video poster="" class="video-item sync-video" data-group="3" autoplay controls muted loop playsinline>
+                    <source src="./static/videos/nips25_ours_rgb/3.mp4" type="video/mp4">
+                  </video>
+                </div>
+                <div style="flex: 1;">
+                  <h4 style="text-align: center; margin-bottom: 10px;">Depth</h4>
+                  <video poster="" class="video-item sync-video" data-group="3" autoplay controls muted loop playsinline>
+                    <source src="./static/videos/nips25_ours_depth/3.mp4" type="video/mp4">
+                  </video>
+                </div>
+              </div>
+            </div>
+            <div class="item">
+              <div style="display: flex; gap: 10px;">
+                <div style="flex: 1;">
+                  <h4 style="text-align: center; margin-bottom: 10px;">RGB</h4>
+                  <video poster="" class="video-item sync-video" data-group="4" autoplay controls muted loop playsinline>
+                    <source src="./static/videos/nips25_ours_rgb/4.mp4" type="video/mp4">
+                  </video>
+                </div>
+                <div style="flex: 1;">
+                  <h4 style="text-align: center; margin-bottom: 10px;">Depth</h4>
+                  <video poster="" class="video-item sync-video" data-group="4" autoplay controls muted loop playsinline>
+                    <source src="./static/videos/nips25_ours_depth/4.mp4" type="video/mp4">
+                  </video>
+                </div>
+              </div>
+            </div>
+            <div class="item">
+              <div style="display: flex; gap: 10px;">
+                <div style="flex: 1;">
+                  <h4 style="text-align: center; margin-bottom: 10px;">RGB</h4>
+                  <video poster="" class="video-item sync-video" data-group="4" autoplay controls muted loop playsinline>
+                    <source src="./static/videos/nips25_ours_rgb/5.mp4" type="video/mp4">
+                  </video>
+                </div>
+                <div style="flex: 1;">
+                  <h4 style="text-align: center; margin-bottom: 10px;">Depth</h4>
+                  <video poster="" class="video-item sync-video" data-group="4" autoplay controls muted loop playsinline>
+                    <source src="./static/videos/nips25_ours_depth/5.mp4" type="video/mp4">
+                  </video>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section> -->
+
+  <section class="hero is-light is-small py-6">
+    <div class="hero-body">
+      <div class="container">
+        <h2 class="title is-3 has-text-centered mb-6 text-2xl font-bold">Comparison of the Rendered RGB and Depth</h2>
+        <div class="grid gap-4 mb-8">
+          <!-- Scene 1 -->
+          <div class="columns is-multiline is-vcentered">
+            <div class="column is-3 has-text-centered">
+              <video class="sync-video-compare" data-group="scene1" autoplay controls muted loop playsinline style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px;">
+                <source src="./static/videos/nips25_depth_rgb_compare/mvs1.mp4" type="video/mp4">
+              </video>
+              <h4 class="mt-2 font-semibold text-gray-800">MVSplat (w/ GT Pose)</h4>
+            </div>
+            <div class="column is-3 has-text-centered">
+              <video class="sync-video-compare" data-group="scene1" autoplay controls muted loop playsinline style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px;">
+                <source src="./static/videos/nips25_depth_rgb_compare/pix1.mp4" type="video/mp4">
+              </video>
+              <h4 class="mt-2 font-semibold text-gray-800">Pixel-Gaussian (w/ GT Pose)</h4>
+            </div>
+            <div class="column is-3 has-text-centered">
+              <video class="sync-video-compare" data-group="scene1" autoplay controls muted loop playsinline style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px;">
+                <source src="./static/videos/nips25_depth_rgb_compare/long1.mp4" type="video/mp4">
+              </video>
+              <h4 class="mt-2 font-semibold text-gray-800">Long-LRM (w/ GT Pose)</h4>
+            </div>
+            <div class="column is-3 has-text-centered">
+              <video class="sync-video-compare" data-group="scene1" autoplay controls muted loop playsinline style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px;">
+                <source src="./static/videos/nips25_depth_rgb_compare/ours1.mp4" type="video/mp4">
+              </video>
+              <h4 class="mt-2 font-semibold text-gray-800">Ours (w/o GT Pose)</h4>
+            </div>
+          </div>
+          <!-- Scene 2 -->
+          <div class="columns is-multiline is-vcentered">
+            <div class="column is-3 has-text-centered">
+              <video class="sync-video-compare" data-group="scene2" autoplay controls muted loop playsinline style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px;">
+                <source src="./static/videos/nips25_depth_rgb_compare/mvs2.mp4" type="video/mp4">
+              </video>
+              <h4 class="mt-2 font-semibold text-gray-800">MVSplat (w/ GT Pose)</h4>
+            </div>
+            <div class="column is-3 has-text-centered">
+              <video class="sync-video-compare" data-group="scene2" autoplay controls muted loop playsinline style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px;">
+                <source src="./static/videos/nips25_depth_rgb_compare/pix2.mp4" type="video/mp4">
+              </video>
+              <h4 class="mt-2 font-semibold text-gray-800">Pixel-Gaussian (w/ GT Pose)</h4>
+            </div>
+            <div class="column is-3 has-text-centered">
+              <video class="sync-video-compare" data-group="scene2" autoplay controls muted loop playsinline style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px;">
+                <source src="./static/videos/nips25_depth_rgb_compare/long2.mp4" type="video/mp4">
+              </video>
+              <h4 class="mt-2 font-semibold text-gray-800">Long-LRM (w/ GT Pose)</h4>
+            </div>
+            <div class="column is-3 has-text-centered">
+              <video class="sync-video-compare" data-group="scene2" autoplay controls muted loop playsinline style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px;">
+                <source src="./static/videos/nips25_depth_rgb_compare/ours2.mp4" type="video/mp4">
+              </video>
+              <h4 class="mt-2 font-semibold text-gray-800">Ours (w/o GT Pose)</h4>
+            </div>
+          </div>
+          <div class="columns is-multiline is-vcentered">
+            <div class="column is-3 has-text-centered">
+              <video class="sync-video-compare" data-group="scene3" autoplay controls muted loop playsinline style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px;">
+                <source src="./static/videos/nips25_depth_rgb_compare/mvs3.mp4" type="video/mp4">
+              </video>
+              <h4 class="mt-2 font-semibold text-gray-800">MVSplat (w/ GT Pose)</h4>
+            </div>
+            <div class="column is-3 has-text-centered">
+              <video class="sync-video-compare" data-group="scene3" autoplay controls muted loop playsinline style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px;">
+                <source src="./static/videos/nips25_depth_rgb_compare/pix3.mp4" type="video/mp4">
+              </video>
+              <h4 class="mt-2 font-semibold text-gray-800">Pixel-Gaussian (w/ GT Pose)</h4>
+            </div>
+            <div class="column is-3 has-text-centered">
+              <video class="sync-video-compare" data-group="scene3" autoplay controls muted loop playsinline style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px;">
+                <source src="./static/videos/nips25_depth_rgb_compare/long3.mp4" type="video/mp4">
+              </video>
+              <h4 class="mt-2 font-semibold text-gray-800">Long-LRM (w/ GT Pose)</h4>
+            </div>
+            <div class="column is-3 has-text-centered">
+              <video class="sync-video-compare" data-group="scene3" autoplay controls muted loop playsinline style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px;">
+                <source src="./static/videos/nips25_depth_rgb_compare/ours3.mp4" type="video/mp4">
+              </video>
+              <h4 class="mt-2 font-semibold text-gray-800">Ours (w/o GT Pose)</h4>
+            </div>
+          </div>
+
+          <div class="columns is-multiline is-vcentered">
+            <div class="column is-3 has-text-centered">
+              <video class="sync-video-compare" data-group="scene4" autoplay controls muted loop playsinline style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px;">
+                <source src="./static/videos/nips25_depth_rgb_compare/mvs4.mp4" type="video/mp4">
+              </video>
+              <h4 class="mt-2 font-semibold text-gray-800">MVSplat (w/ GT Pose)</h4>
+            </div>
+            <div class="column is-3 has-text-centered">
+              <video class="sync-video-compare" data-group="scene4" autoplay controls muted loop playsinline style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px;">
+                <source src="./static/videos/nips25_depth_rgb_compare/pix4.mp4" type="video/mp4">
+              </video>
+              <h4 class="mt-2 font-semibold text-gray-800">Pixel-Gaussian (w/ GT Pose)</h4>
+            </div>
+            <div class="column is-3 has-text-centered">
+              <video class="sync-video-compare" data-group="scene4" autoplay controls muted loop playsinline style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px;">
+                <source src="./static/videos/nips25_depth_rgb_compare/long4.mp4" type="video/mp4">
+              </video>
+              <h4 class="mt-2 font-semibold text-gray-800">Long-LRM (w/ GT Pose)</h4>
+            </div>
+            <div class="column is-3 has-text-centered">
+              <video class="sync-video-compare" data-group="scene4" autoplay controls muted loop playsinline style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px;">
+                <source src="./static/videos/nips25_depth_rgb_compare/ours4.mp4" type="video/mp4">
+              </video>
+              <h4 class="mt-2 font-semibold text-gray-800">Ours (w/o GT Pose)</h4>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    // Synchronize video playback within each scene group
+    document.querySelectorAll('.sync-video-compare').forEach(video => {
+      video.addEventListener('play', () => {
+        const group = video.dataset.group;
+        document.querySelectorAll(`.sync-video-compare[data-group="${group}"]`).forEach(v => {
+          if (v !== video && v.paused) v.play();
+        });
+      });
+
+      video.addEventListener('pause', () => {
+        const group = video.dataset.group;
+        document.querySelectorAll(`.sync-video-compare[data-group="${group}"]`).forEach(v => {
+          if (v !== video && !v.paused) v.pause();
+        });
+      });
+
+      video.addEventListener('seeked', () => {
+        const group = video.dataset.group;
+        const currentTime = video.currentTime;
+        document.querySelectorAll(`.sync-video-compare[data-group="${group}"]`).forEach(v => {
+          if (v !== video && Math.abs(v.currentTime - currentTime) > 0.1) {
+            v.currentTime = currentTime;
+          }
+        });
+      });
+    });
+  </script>
+
+
+
+  <!-- <div class="w3-center">    
+    <h2 class="title is-3" style="text-align: center;">Qualitative Results</h2>
+    <div style="width: 100%; display: inline-block; margin-top: -4%;">
+      <video controls style="width:100%; transform: scale(0.8);" autoplay loop playsinline muted>
+        <source src="static/videos/re10k_no_label.mp4" type="video/mp4">
+        Sorry, your browser doesn't support embedded videos.
+      </video>
+    </div>
+    <h2 class="title is-3" style="text-align: center; font-size: 130%; margin-top: -3.5%;">RE10k</h2>
+  </div>
+  <div class="w3-center">
+    <div style="width: 100%; display: inline-block; margin-top: -2%;">
+      <video controls style="width:100%; transform: scale(0.8);" autoplay loop playsinline muted>
+        <source src="static/videos/acid_no_label.mp4" type="video/mp4">
+        Sorry, your browser doesn't support embedded videos.
+      </video>
+    </div>
+  <h2 class="title is-3" style="text-align: center; font-size: 130%; margin-top: -3.5%;">ACID</h2>
+  </div>
+  <div class="w3-center">
+    <div style="width: 100%; display: inline-block; margin-top: -3%;">
+      <video controls style="width:100%; transform: scale(0.8);" autoplay loop playsinline muted>
+        <source src="static/videos/dl3dv_no_label.mp4" type="video/mp4">
+        Sorry, your browser doesn't support embedded videos.
+      </video>
+    </div>
+  <h2 class="title is-3" style="text-align: center; font-size: 130%; margin-top: -4%;">DL3DV</h2>
+  </div>   -->
+
+
+
+
+
+
+  <section class="section">
+    <div class="container is-max-desktop">
+      <!-- Concurrent Work. -->
+      <div class="columns is-centered has-text-centered">
+        <div class="column is-full-width">
+          <h2 class="title is-3">Pipeline</h2>
+          <div class="content has-text-justified">
+            <p align="justify">Given a stream of unposed and uncalibrated images as input, we employ a 3D reconstruction network to achieve online generalizable Gaussian prediction, reconstructing over 50 views at a speed exceeding 10 FPS.</p> 
+            <img src="./static/images/Salon3R_pipeline.png">
+            <!-- <img src="./static/images/saliency.png">
+            <p align="justify">Visualization of the rendered 3D Saliency. </p>             -->
+            <!-- <img src="./static/images/gs1.png" style="width:100%; display: block; margin: 0 auto;">
+            <p align="justify">Given a sequence of unposed and uncalibrated images as input, our method achieves online generalizable Gaussian reconstruction, allowing high-quality rendering, accurate depth estimation, and efficient scene reconstruction with
+              > 80% redundancy removal with > 10 FPS speed.  -->
+            <img src="./static/images/gs3.png" style="width:80%; display: block; margin: 0 auto;">       
+            <img src="./static/images/gs2.jpg" style="width:80%; display: block; margin: 0 auto;">
+            <p align="justify">Visualization of Global Gaussian Splatting and Extrapolation Views. We zoom in extrapolation views for better comparison with FreeSplat (w/ GT pose)
+            
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <section class="section">
+    <div class="container is-max-desktop">
+      <!-- Concurrent Work. -->
+      <div class="columns is-centered has-text-centered">
+        <div class="column is-full-width">
+          <h2 class="title is-3">Quantitative Comparisons</h2>
+					<img src="./static/images/qualitative1.png" style="width:100%; display: block; margin: 0 auto;">
+          <p class="center-text" style="width: 100%; text-align: center; margin: 0 auto;">
+            Qualitative Comparison on ScanNet dataset. Given 10 context views as input, we compare the novel view synthesis results for both rendered color and depth. We also provide qualitative results in supplementary material.
+          </p>                      
+					<img src="./static/images/qualitative2.png" style="width:100%; display: block; margin-top: 3%;">
+          <p class="center-text" style="width: 100%; text-align: center; margin: 0 auto;">
+            Qualitative Results of Novel View Synthesis with Rendered RGB and Depth on Replica and Scannet++ datasets.
+          </p>            
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered has-text-centered">
+        <div class="column is-full-width">
+          <h2 class="title is-3">Novel View Evaluation and Depth Estimation Results</h2>
+					<img src="./static/images/table_scannet1.png" style="width:80%">
+
+          <!-- <p class="center-text" style="width: 80%; text-align: left; margin: 0 auto;">
+            Table 1. Generalizable Novel View Evaluation results on ScanNet. We conduct experiments on different number of inputs: 10, 30, 50 views. PF refers to Pose-free methods.
+          </p> -->
+          <img src="./static/images/table_scannet2.png" style="width:80%">
+          <!-- <p class="center-text" style="width: 80%; text-align: left; margin: 0 auto;">
+            Table 2. Novel view depth evaluation on ScanNet. PF refers to Pose-free methods.
+          </p> -->
+          <img src="./static/images/table_rep_pp.png" style="width:80%">
+          <!-- <p class="center-text" style="width: 80%; text-align: left; margin: 0 auto;">
+            Table 3. Zero-shot Novel View Synthesis on Replica and ScanNet++ from 10 views.
+
+            </p> -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered has-text-centered">
+        <div class="column is-full-width">
+          <h2 class="title is-3">Ablation Study</h2>
+          <img src="./static/images/ablation_img.png" style="width:100%">
+          <p class="center-text" style="width: 100%; text-align: left; margin: 0 auto;">
+            Applying β from 0 to 0.5 removes most redundant Gaussians and significantly improves the performance. A larger β = 0.8 could further remove redundant Gaussians with little degradation.
+          </p>
+
+          <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 30px;">
+            <div style="flex: 1; max-width: 45%;">
+              <img src="./static/images/ablation1.png" style="width:100%">
+              <p class="center-text" style="width: 100%; text-align: left; margin: 10px 0 0 0;">
+               Ablation study on the Number of Context Views. We control the input views from 10 to 200 in the office 02 scene on Replica
+              </p>
+            </div>
+            <div style="flex: 1; max-width: 45%;">
+              <img src="./static/images/ablation2.png" style="width:100%">
+              <p class="center-text" style="width: 100%; text-align: left; margin: 10px 0 0 0;">
+             Ablation Study for the effects of different components on ScanNet
+              </p>
+            </div>
+          </div>
+          <img src="./static/images/ablation3.png" style="width:80%">
+          <p class="center-text" style="width: 60%; text-align: left; margin: 0 auto;">
+          Ablation study on the Resolution of Quantization. We control the resolution from 0 (no quantization) to 0.02 from 30 views in the office 02 scene on Replica                                        
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <script>
+    new BeforeAfter({
+      id: '#example1'
+    });
+    new BeforeAfter({
+      id: '#example2'
+    });
+    new BeforeAfter({
+      id: '#example4'
+    });
+    new BeforeAfter({
+      id: '#example5'
+    });
+
+    // 添加视频同步播放功能
+    document.addEventListener('DOMContentLoaded', function() {
+      const syncVideos = document.querySelectorAll('.sync-video');
+      
+      // 为每组视频添加同步事件监听器
+      syncVideos.forEach(video => {
+        const group = video.getAttribute('data-group');
+        const groupVideos = document.querySelectorAll(`[data-group="${group}"]`);
+        
+        video.addEventListener('play', () => {
+          groupVideos.forEach(v => {
+            if (v !== video && v.paused) {
+              v.currentTime = video.currentTime;
+              v.play();
+            }
+          });
+        });
+        
+        video.addEventListener('pause', () => {
+          groupVideos.forEach(v => {
+            if (v !== video && !v.paused) {
+              v.pause();
+            }
+          });
+        });
+        
+        video.addEventListener('seeked', () => {
+          groupVideos.forEach(v => {
+            if (v !== video) {
+              v.currentTime = video.currentTime;
+            }
+          });
+        });
+      });
+
+      // 添加对比视频的同步功能
+      const compareVideos = document.querySelectorAll('.sync-video-compare');
+      
+      compareVideos.forEach(video => {
+        const group = video.getAttribute('data-group');
+        const groupVideos = document.querySelectorAll(`[data-group="${group}"]`);
+        
+        video.addEventListener('play', () => {
+          groupVideos.forEach(v => {
+            if (v !== video && v.paused) {
+              v.currentTime = video.currentTime;
+              v.play();
+            }
+          });
+        });
+        
+        video.addEventListener('pause', () => {
+          groupVideos.forEach(v => {
+            if (v !== video && !v.paused) {
+              v.pause();
+            }
+          });
+        });
+        
+        video.addEventListener('seeked', () => {
+          groupVideos.forEach(v => {
+            if (v !== video) {
+              v.currentTime = video.currentTime;
+            }
+          });
+        });
+      });
+    });
+
+  </script>
+
+
+
+  <footer class="footer">
+    <div class="container">
+      <div class="content has-text-centered">
+        <a class="icon-link" href="https://www.researchgate.net/profile/Jiaxin-Guo-6/publication/396548217_SaLon3R_Structure-aware_Long-term_Generalizable_3D_Reconstruction_from_Unposed_Images/links/68f1bc17ffdca73694b873ac/SaLon3R-Structure-aware-Long-term-Generalizable-3D-Reconstruction-from-Unposed-Images.pdf?_tp=eyJjb250ZXh0Ijp7ImZpcnN0UGFnZSI6InByb2ZpbGUiLCJwYWdlIjoicHVibGljYXRpb24iLCJwcmV2aW91c1BhZ2UiOiJfZGlyZWN0In19">
+          <i class="fas fa-file-pdf"></i>
+        </a>
+        <a class="icon-link" href="https://github.com/wrld/SaLon3R" class="external-link" disabled>
+          <i class="fab fa-github"></i>
+        </a>
+      </div>
+      <div class="columns is-centered">
+        <div class="column is-8">
+          <div class="content">
+            <p>
+              This website borrowed template from <a href="https://github.com/nerfies/nerfies.github.io">nerfies</a> and <a href="https://github.com/haofeixu/haofeixu.github.io/tree/master/depthsplat">depthsplat</a>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+
+</html>
